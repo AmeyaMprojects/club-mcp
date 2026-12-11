@@ -1,0 +1,26 @@
+# Who can use the server, and with which role.
+# The server reads CLUB_MCP_USER at startup and looks it up here.
+# Unknown users get no access (fail closed).
+#
+# Roles:
+#   president, treasurer: everything, including sponsorship amounts
+#   officer:              events (all), meeting notes, sponsor emails, sponsor names/stages (no amounts)
+#   member:               member-facing events only
+#
+# To remove a graduating officer, delete their entry. Nothing else to change.
+
+[users.maya]
+name = "Maya Okafor"
+role = "president"
+
+[users.daniel]
+name = "Daniel Reyes"
+role = "treasurer"
+
+[users.priya]
+name = "Priya Natarajan"
+role = "officer"
+
+[users.sam]
+name = "Sam Whitfield"
+role = "member"
